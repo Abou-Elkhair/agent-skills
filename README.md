@@ -1,30 +1,57 @@
 # Agent Skills
 
-مهارتان مستقلتان. اختار الأولى لتصميم المنتج، والتانية للكتابة وترجمة الشاشات واستخراج النصوص.
+مكتبة مهارات لتصميم المنتجات الرقمية وكتابة محتوى واجهاتها. يمكنك استخدام كل مهارة بشكل مستقل، أو الجمع بينهما لتصميم شاشة ثم تكييف نصوصها مع لغة المستخدم وسوقه.
+
+## [Design System Architect](skills/design-system-architect/SKILL.md)
+
+استخدم هذه المهارة لبناء نظام تصميم جديد أو تحويل متطلبات المنتج إلى شاشات تعتمد على مكتبة المكوّنات الموجودة في مشروعك.
+
+- **بناء نظام جديد** — تقارن ثلاثة اتجاهات بصرية على نفس المهمة. بعد اختيار الاتجاه، تحدّد الألوان والخطوط والمسافات وتعرض عيّنة تفاعلية للمراجعة قبل استكمال المكتبة.
+- **تصميم شاشات بنظام معتمد** — تربط كل قاعدة عمل بالمكوّن المناسب وحالاته، وتحدّد ما يمكن إعادة استخدامه وأين تحتاج المكتبة إلى إضافة.
+- **دعم منصات وهويات متعددة** — تضبط سلوك المكوّنات للويب وAndroid وiOS، وتفصل قيم الألوان والخطوط عن المكوّنات لتسهيل تخصيص الهوية لكل عميل.
+- **مراجعة التنفيذ** — تقارن التصميم في Figma بالكود، وتراجع التباين والتنقّل بلوحة المفاتيح واتجاه الواجهة وحالات التحميل والخطأ.
+
+### مثال تطبيقي
+
+> استخدم مكتبة المشروع لتصميم شاشة تغيير موعد الحجز. يظلّ الموعد الحالي مؤكدًا حتى ينجح حجز الموعد الجديد. صمّم الشاشة بالعربية والإنجليزية.
+
+تغطي النتيجة اختيار الموعد ومراجعة التغيير وانتظار التأكيد، وما يراه المستخدم إذا أصبح الموعد الجديد غير متاح. أرفق رابط مكتبة Figma أو حدّد مسارها في المشروع لمطابقة المكوّنات المعتمدة.
+
+[تطبيق نظام موجود](skills/design-system-architect/references/apply.md) · [المكوّنات الأساسية](skills/design-system-architect/references/components.md) · [سيناريوهات الاختبار](tests/scenarios.md)
 
 ## [UX Writing & Localization](skills/ux-writing-localization/SKILL.md)
 
-جرّب «عرّب الشاشة للسوق السعودي، كل عنصر لوحده» أو «get text» للنقل الحرفي.
+استخدم هذه المهارة لكتابة نصوص الواجهة من متطلبات المنتج، أو تحسين نص موجود، أو ترجمة شاشة كاملة بما يناسب جمهورها. تراعي المهارة وظيفة كل عنصر، والمساحة المتاحة، والمصطلحات المعتمدة في المشروع.
 
-[Screen workflow](skills/ux-writing-localization/references/screens.md) · [Glossary template](skills/ux-writing-localization/assets/glossary.csv) · [Catalog QA](skills/ux-writing-localization/references/catalogs.md) · [Acceptance scenarios](tests/copy-scenarios.md)
+- **كتابة المحتوى ومراجعته** — تصيغ عناوين الشاشات والأزرار ورسائل الخطأ والتأكيد، وتوضّح للمستخدم ما حدث وما يمكنه فعله بعد ذلك.
+- **ترجمة الشاشات** — تستخرج النصوص الظاهرة في لقطة الشاشة، بما فيها الجداول والرسوم البيانية والنصوص المساعدة، وتقدّم ترجمة كل عنصر في مربع مستقل جاهز للنسخ.
+- **النقل الحرفي** — يحافظ طلب `Get Text` على النص بلغته الأصلية وترتيبه وأخطائه الإملائية، مع تحديد الأجزاء غير المقروءة.
+- **توحيد المصطلحات** — تستخدم قاموسًا مستقلًا لكل مشروع، وتراجع مفاتيح ملفات الترجمة والمتغيّرات مثل `{userName}` حتى تظل صالحة للاستخدام في الكود.
 
-## Design System Architect
+### مثال تطبيقي
 
-مكتبة شخصية لتصميم المنتجات بالعربي والإنجليزي. استخدم نفس المهارة لبناء نظام جديد أو تطبيق نظام معتمد على مشروع. لو عندك نظام جاهز، حدّد مكانه في ملفات المشروع أو ابعت رابط فيجما بصلاحية قراءة.
+> عرّب شاشة تغيير الموعد للسوق السعودي. حافظ على رقم الحجز، واكتب كل عنصر في مربع منفصل. اقترح بديلًا أقصر لو مساحة الزر محدودة.
 
-[Skill](skills/design-system-architect/SKILL.md) · [Apply a system](skills/design-system-architect/references/apply.md) · [Core components](skills/design-system-architect/references/components.md) · [Test cases](tests/scenarios.md)
+إذا ظهر في الشاشة نص يفيد بأن الموعد الجديد لم يعد متاحًا، وكان الحجز الأصلي ما زال مؤكدًا، يمكن أن تكون الصياغة كالتالي.
 
-### Design system examples
+| العنصر | النص المقترح |
+| ---: | ---: |
+| العنوان | الموعد الجديد لم يعد متاحًا |
+| الرسالة | حجزك الحالي ما زال مؤكدًا. اختر موعدًا آخر. |
+| الزر | اختيار موعد آخر |
 
-| Ask | Expected first output |
-| --- | --- |
-| ابني نظام تصميم لتطبيق حجوزات بالعربي والإنجليزي | Three researched directions, then wait for selection |
-| استخدم مكتبة المشروع لبناء صفحة تعديل الحجز | Map business rules to existing components, then build the requested UI |
-| راجع تباين الثيم الجديد | Scoped findings with evidence |
-| حسّن رسالة الخطأ بس | Ready-to-use copy |
+[ترجمة الشاشات](skills/ux-writing-localization/references/screens.md) · [قالب قاموس المصطلحات](skills/ux-writing-localization/assets/glossary.csv) · [فحص ملفات الترجمة](skills/ux-writing-localization/references/catalogs.md) · [سيناريوهات الاختبار](tests/copy-scenarios.md)
 
-Each skill is portable. Keep its references, scripts and assets together. Project libraries, user research, fonts, Figma access and build tools are separate inputs. No automatic account connection, publication or installation is configured.
+## استخدام المكتبة وتطويرها
 
-## Maintenance
+احتفظ بملفات كل مهارة ومراجعها وأدواتها داخل المجلد نفسه. يتطلب تعديل ملفات Figma مباشرةً صلاحية الكتابة على الملف المستهدف.
 
-Run `python3 -B -m unittest discover -s tests -v` from the repository root with Python 3.9+. Rehearse [behavioral scenarios](tests/scenarios.md) separately after workflow changes. Keep real client material outside this repo. Describe changes and record which scenarios were actually run.
+لتشغيل الاختبارات الآلية من المجلد الرئيسي للمستودع، استخدم Python 3.9 أو أحدث.
+
+```sh
+python3 -B -m unittest discover -s tests -v
+```
+
+## قريبًا
+
+سنضيف مهارات جديدة إلى المكتبة لتغطية المزيد من مهام البحث والتصميم وتطوير المنتجات الرقمية.
