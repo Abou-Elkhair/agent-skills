@@ -1,8 +1,24 @@
 # Agent Skills
 
-مكتبة مهارات لتصميم المنتجات الرقمية وكتابة محتوى واجهاتها. يمكنك استخدام كل مهارة بشكل مستقل، أو الجمع بينهما لتصميم شاشة ثم تكييف نصوصها مع لغة المستخدم وسوقه.
+مكتبة مهارات لتصميم المنتجات الرقمية وكتابة محتوى واجهاتها. يمكنك استخدام كل مهارة بشكل مستقل، أو الجمع بينها للبحث عن فرص في السوق وتصميم الواجهات وتكييف محتواها مع جمهورك.
 
 [التثبيت في Codex](#codex) · [التثبيت في Claude](#claude) · [التثبيت في Claude Code](#claude-code)
+
+## [UX Competitive Analysis](skills/ux-competitive-analysis/SKILL.md)
+
+ابدأ بوصف المنتج والجمهور والقرار الذي تريد اتخاذه. تبحث المهارة عن منافسين محليين وإقليميين وعالميين، ثم تقارن خطوات إنجاز نفس المهمة في كل منتج. يستهدف البحث المتعمق ستة منافسين على الأقل عند توفر أدلة مناسبة.
+
+- **المزايا وتجربة الاستخدام** — توضّح ما تفعله كل ميزة، وكيف يصل إليها المستخدم، وأين قد يتعثر. تربط الخطوات بلقطات حقيقية عند توفرها والسماح باستخدامها.
+- **آراء المستخدمين** — تفصل تقييم التطبيق عن المراجعات الخاصة بكل ميزة، وتعرض المدح والشكاوى وحجم العينة وحدودها.
+- **قرارات المنتج** — ترتّب فرص التحسين، وتقترح نطاق الإصدار الأول وهيكل المعلومات ومسارات الاستخدام، مع مصادر وتوصيات قابلة للاختبار.
+
+### مثال تطبيقي
+
+> نصمّم تطبيق حجوزات عيادات في مصر. قارن تغيير الموعد عند المنافسين. كيف يعرف المريض أن التغيير تأكد؟ اعرض الشاشات المتاحة وآراء المستخدمين، واقترح مسارًا يحافظ على الحجز الأصلي إذا تعذّر التعديل.
+
+تشمل المخرجات الافتراضية تقرير HTML تفاعليًا ونسخة PDF وملف Excel وموجز تصميم `design-brief.md`. يتطلب البحث المباشر وصولًا إلى المصادر. يوضّح [دليل التصدير](skills/ux-competitive-analysis/references/delivery.md) متطلبات إنشاء الملفات.
+
+[تحليل المزايا](skills/ux-competitive-analysis/references/features.md) · [تحليل الآراء](skills/ux-competitive-analysis/references/feedback.md) · [منهج التقييم](skills/ux-competitive-analysis/references/evaluation.md) · [قالب البحث](skills/ux-competitive-analysis/assets/study.json)
 
 ## [Design System Architect](skills/design-system-architect/SKILL.md)
 
@@ -46,11 +62,11 @@
 
 ## تثبيت المهارات
 
-يمكنك تثبيت مهارة واحدة أو الاثنتين. إذا كان المستودع خاصًا، استخدم حساب GitHub لديه صلاحية القراءة. لا تضع كلمة المرور أو رمز الوصول في المحادثة.
+يمكنك تثبيت مهارة واحدة أو أكثر. إذا كان المستودع خاصًا، استخدم حساب GitHub لديه صلاحية القراءة. لا تضع كلمة المرور أو رمز الوصول في المحادثة.
 
 ### Codex
 
-انسخ رسالة المهارة المطلوبة إلى محادثة في Codex. لتثبيت المهارتين، أرسل كل رسالة على حدة.
+انسخ رسالة المهارة المطلوبة إلى محادثة في Codex. لتثبيت عدة مهارات، أرسل كل رسالة على حدة.
 
 **Design System Architect**
 
@@ -70,10 +86,21 @@ https://github.com/Abou-Elkhair/agent-skills/tree/main/skills/ux-writing-localiz
 Keep existing skills unchanged and verify the installation.
 ```
 
-**للتحقق**، افتح محادثة جديدة واكتب `$` ثم اختر اسم المهارة. جرّب أحد الطلبين التاليين.
+**UX Competitive Analysis**
+
+```text
+$skill-installer
+Install ux-competitive-analysis from the following GitHub folder for all my projects.
+https://github.com/Abou-Elkhair/agent-skills/tree/main/skills/ux-competitive-analysis
+Keep existing skills unchanged and verify the installation.
+```
+
+**للتحقق**، افتح محادثة جديدة واكتب `$` ثم اختر اسم المهارة. جرّب أحد الطلبات التالية.
 
 - `$design-system-architect` صمّم شاشة تغيير الموعد باستخدام مكوّنات المشروع.
 - `$ux-writing-localization` عرّب الشاشة المرفقة للسوق السعودي، وضع كل نص في مربع مستقل.
+
+- `$ux-competitive-analysis` قارن تجربة تعديل المواعيد في تطبيقات حجز العيادات في مصر.
 
 ### Claude
 
@@ -82,12 +109,13 @@ Keep existing skills unchanged and verify the installation.
 1. من أعلى صفحة المستودع في GitHub، اختر **Code → Download ZIP** ثم فكّ الضغط.
 2. افتح مجلد `skills` واضغط مجلد المهارة المطلوب بالكامل. على الماك، انقر بزر الفأرة الأيمن على المجلد واختر **Compress**. تأكد من وجود `SKILL.md` داخل مجلد المهارة مباشرةً.
 3. افتح [Claude Plugins](https://claude.ai/plugins) واختر **Add → Upload plugin**. إذا ظهرت لك واجهة **Customize**، اتبع **Customize → Skills → + → Create skill → Upload a skill**.
-4. ارفع الملف المناسب من الجدول وفعّل المهارة. كرّر الخطوة للمهارة الثانية إذا أردت استخدامهما معًا.
+4. ارفع الملف المناسب من الجدول وفعّل المهارة. كرّر الخطوة لكل مهارة تريد استخدامها.
 
 | المهارة | المجلد المطلوب ضغطه | الملف الذي ترفعه |
 | --- | --- | --- |
 | Design System Architect | `skills/design-system-architect` | `design-system-architect.zip` |
 | UX Writing & Localization | `skills/ux-writing-localization` | `ux-writing-localization.zip` |
+| UX Competitive Analysis | `skills/ux-competitive-analysis` | `ux-competitive-analysis.zip` |
 
 **للتحقق**، ابحث عن المهارة ضمن **Your plugins** أو **Skills** واطلب استخدامها بالاسم في محادثة جديدة. إذا تعذّر تفعيلها، راجع **Settings → Capabilities** وتأكد من تفعيل **Create and edit files** أو **Code execution and file creation**.
 
@@ -118,7 +146,14 @@ mkdir -p "$HOME/.claude/skills"
 test -f skills/ux-writing-localization/SKILL.md && ln -s "$PWD/skills/ux-writing-localization" "$HOME/.claude/skills/"
 ```
 
-**٣. تحقّق من التثبيت.** افتح Claude Code واكتب `/skills`، ثم استخدم `/design-system-architect` أو `/ux-writing-localization` متبوعًا بطلبك. إذا ظهر `File exists` أثناء الربط، تحقّق من النسخة الموجودة قبل إجراء أي تغيير.
+**UX Competitive Analysis**
+
+```sh
+mkdir -p "$HOME/.claude/skills"
+test -f skills/ux-competitive-analysis/SKILL.md && ln -s "$PWD/skills/ux-competitive-analysis" "$HOME/.claude/skills/"
+```
+
+**٣. تحقّق من التثبيت.** افتح Claude Code واكتب `/skills`، ثم استخدم `/design-system-architect` أو `/ux-writing-localization` أو `/ux-competitive-analysis` متبوعًا بطلبك. إذا ظهر `File exists` أثناء الربط، تحقّق من النسخة الموجودة قبل إجراء أي تغيير.
 
 **التحديثات** — لتحديث الروابط المحلية في Claude Code، نفّذ `git pull --ff-only` من مجلد المستودع. النسخ المثبّتة عبر رسائل Codex أو ملفات ZIP لا تتحدّث تلقائيًا عند تغيير المستودع.
 

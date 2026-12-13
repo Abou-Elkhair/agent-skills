@@ -1,0 +1,12 @@
+{
+  "title": "", "lang": "ar", "date": "", "method": "", "limits": "", "summary": "",
+  "weights": {"usability":20,"features":15,"ia":10,"visual":10,"interaction":10,"feedback":10,"access":5,"locale":5,"trust":10,"innovation":5},
+  "sources": [{"id":"","kind":"","url":"","date":"","locator":""}],
+  "products": [{"id":"","name":"","scope":"","profile":"","refs":[]}],
+  "features": [{"id":"","product":"","feature":"","market":"","platform":"","status":"unknown","analysis":"","flow":"","screen_gap":"","refs":[]}],
+  "screens": [],
+  "reviews": [],
+  "ratings": [],
+  "decisions": [{"priority":"","proposal":"","reason":"","test":"","refs":[]}],
+  "brief": {"MVP":"","IA":"","UX":""}
+}

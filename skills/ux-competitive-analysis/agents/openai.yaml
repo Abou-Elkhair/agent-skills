@@ -1,0 +1,4 @@
+interface:
+  display_name: "UX Competitive Analysis"
+  short_description: "Compare product flows, evidence and feature feedback"
+  default_prompt: "Use $ux-competitive-analysis to research competing products for my business brief and recommend an MVP."
