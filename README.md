@@ -1,10 +1,20 @@
-# Design System Architect
+# Agent Skills
+
+مهارتان مستقلتان. اختار الأولى لتصميم المنتج، والتانية للكتابة وترجمة الشاشات واستخراج النصوص.
+
+## [UX Writing & Localization](skills/ux-writing-localization/SKILL.md)
+
+جرّب «عرّب الشاشة للسوق السعودي، كل عنصر لوحده» أو «get text» للنقل الحرفي.
+
+[Screen workflow](skills/ux-writing-localization/references/screens.md) · [Glossary template](skills/ux-writing-localization/assets/glossary.csv) · [Catalog QA](skills/ux-writing-localization/references/catalogs.md) · [Acceptance scenarios](tests/copy-scenarios.md)
+
+## Design System Architect
 
 مكتبة شخصية لتصميم المنتجات بالعربي والإنجليزي. استخدم نفس المهارة لبناء نظام جديد أو تطبيق نظام معتمد على مشروع. لو عندك نظام جاهز، حدّد مكانه في ملفات المشروع أو ابعت رابط فيجما بصلاحية قراءة.
 
 [Skill](skills/design-system-architect/SKILL.md) · [Apply a system](skills/design-system-architect/references/apply.md) · [Core components](skills/design-system-architect/references/components.md) · [Test cases](tests/scenarios.md)
 
-## One skill, different starting points
+### Design system examples
 
 | Ask | Expected first output |
 | --- | --- |
@@ -13,7 +23,7 @@
 | راجع تباين الثيم الجديد | Scoped findings with evidence |
 | حسّن رسالة الخطأ بس | Ready-to-use copy |
 
-Version 0.1.0 includes one portable skill folder. Keep its references, scripts and assets together. Project libraries, user research, fonts, Figma access and build tools are separate inputs. No automatic account connection, publication or installation is configured.
+Each skill is portable. Keep its references, scripts and assets together. Project libraries, user research, fonts, Figma access and build tools are separate inputs. No automatic account connection, publication or installation is configured.
 
 ## Maintenance
 

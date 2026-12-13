@@ -1,0 +1,4 @@
+interface:
+  display_name: "UX Writing & Localization"
+  short_description: "Write, extract and localize interface copy for real users"
+  default_prompt: "Use $ux-writing-localization to localize every visible string in this screenshot for Saudi Arabic."
