@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design System Architect"
+  short_description: "Build bilingual design systems across brands and platforms"
+  default_prompt: "Use $design-system-architect to design an Arabic and English product system for web, Android and iOS."

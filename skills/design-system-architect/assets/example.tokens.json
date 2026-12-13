@@ -1,0 +1,16 @@
+{
+  "palette": {
+    "$type": "color",
+    "ink": {"$value": {"colorSpace": "srgb", "components": [0.1, 0.2, 0.3]}},
+    "paper": {"$value": {"colorSpace": "srgb", "components": [1, 1, 1]}}
+  },
+  "action": {
+    "fill": {"$type": "color", "$value": "{palette.ink}"},
+    "text": {"$type": "color", "$value": "{palette.paper}"}
+  },
+  "button": {
+    "$type": "color",
+    "fill": {"$value": "{action.fill}"},
+    "label": {"$value": "{action.text}"}
+  }
+}
