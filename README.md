@@ -2,6 +2,8 @@
 
 مكتبة مهارات لتصميم المنتجات الرقمية وكتابة محتوى واجهاتها. يمكنك استخدام كل مهارة بشكل مستقل، أو الجمع بينهما لتصميم شاشة ثم تكييف نصوصها مع لغة المستخدم وسوقه.
 
+[التثبيت في Codex](#codex) · [التثبيت في Claude](#claude) · [التثبيت في Claude Code](#claude-code)
+
 ## [Design System Architect](skills/design-system-architect/SKILL.md)
 
 استخدم هذه المهارة لبناء نظام تصميم جديد أو تحويل متطلبات المنتج إلى شاشات تعتمد على مكتبة المكوّنات الموجودة في مشروعك.
@@ -41,6 +43,86 @@
 | الزر | اختيار موعد آخر |
 
 [ترجمة الشاشات](skills/ux-writing-localization/references/screens.md) · [قالب قاموس المصطلحات](skills/ux-writing-localization/assets/glossary.csv) · [فحص ملفات الترجمة](skills/ux-writing-localization/references/catalogs.md) · [سيناريوهات الاختبار](tests/copy-scenarios.md)
+
+## تثبيت المهارات
+
+يمكنك تثبيت مهارة واحدة أو الاثنتين. إذا كان المستودع خاصًا، استخدم حساب GitHub لديه صلاحية القراءة. لا تضع كلمة المرور أو رمز الوصول في المحادثة.
+
+### Codex
+
+انسخ رسالة المهارة المطلوبة إلى محادثة في Codex. لتثبيت المهارتين، أرسل كل رسالة على حدة.
+
+**Design System Architect**
+
+```text
+$skill-installer
+Install design-system-architect from the following GitHub folder for all my projects.
+https://github.com/Abou-Elkhair/agent-skills/tree/main/skills/design-system-architect
+Keep existing skills unchanged and verify the installation.
+```
+
+**UX Writing & Localization**
+
+```text
+$skill-installer
+Install ux-writing-localization from the following GitHub folder for all my projects.
+https://github.com/Abou-Elkhair/agent-skills/tree/main/skills/ux-writing-localization
+Keep existing skills unchanged and verify the installation.
+```
+
+**للتحقق**، افتح محادثة جديدة واكتب `$` ثم اختر اسم المهارة. جرّب أحد الطلبين التاليين.
+
+- `$design-system-architect` صمّم شاشة تغيير الموعد باستخدام مكوّنات المشروع.
+- `$ux-writing-localization` عرّب الشاشة المرفقة للسوق السعودي، وضع كل نص في مربع مستقل.
+
+### Claude
+
+تعمل هذه الطريقة في المتصفح وتطبيق سطح المكتب. تحتاج إلى ملف ZIP مستقل لكل مهارة.
+
+1. من أعلى صفحة المستودع في GitHub، اختر **Code → Download ZIP** ثم فكّ الضغط.
+2. افتح مجلد `skills` واضغط مجلد المهارة المطلوب بالكامل. على الماك، انقر بزر الفأرة الأيمن على المجلد واختر **Compress**. تأكد من وجود `SKILL.md` داخل مجلد المهارة مباشرةً.
+3. افتح [Claude Plugins](https://claude.ai/plugins) واختر **Add → Upload plugin**. إذا ظهرت لك واجهة **Customize**، اتبع **Customize → Skills → + → Create skill → Upload a skill**.
+4. ارفع الملف المناسب من الجدول وفعّل المهارة. كرّر الخطوة للمهارة الثانية إذا أردت استخدامهما معًا.
+
+| المهارة | المجلد المطلوب ضغطه | الملف الذي ترفعه |
+| --- | --- | --- |
+| Design System Architect | `skills/design-system-architect` | `design-system-architect.zip` |
+| UX Writing & Localization | `skills/ux-writing-localization` | `ux-writing-localization.zip` |
+
+**للتحقق**، ابحث عن المهارة ضمن **Your plugins** أو **Skills** واطلب استخدامها بالاسم في محادثة جديدة. إذا تعذّر تفعيلها، راجع **Settings → Capabilities** وتأكد من تفعيل **Create and edit files** أو **Code execution and file creation**.
+
+### Claude Code
+
+اكتب `/skills` أولًا. إذا وجدت المهارة ضمن `claude.ai sync`، يمكنك استخدامها مباشرةً. للتثبيت المحلي على macOS أو Linux، اتبع الخطوات التالية.
+
+**١. افتح مجلد المستودع في الطرفية.** إذا لم تكن لديك نسخة محلية، نفّذ الأمرين مرة واحدة.
+
+```sh
+git clone https://github.com/Abou-Elkhair/agent-skills.git
+cd agent-skills
+```
+
+**٢. من المجلد الرئيسي للمستودع، نفّذ أوامر المهارة المطلوبة.** تنشئ هذه الأوامر رابطًا محليًا يتيح استخدام المهارة في جميع مشاريعك على الجهاز. احتفظ بالمستودع في مكانه حتى يظل الرابط صالحًا.
+
+**Design System Architect**
+
+```sh
+mkdir -p "$HOME/.claude/skills"
+test -f skills/design-system-architect/SKILL.md && ln -s "$PWD/skills/design-system-architect" "$HOME/.claude/skills/"
+```
+
+**UX Writing & Localization**
+
+```sh
+mkdir -p "$HOME/.claude/skills"
+test -f skills/ux-writing-localization/SKILL.md && ln -s "$PWD/skills/ux-writing-localization" "$HOME/.claude/skills/"
+```
+
+**٣. تحقّق من التثبيت.** افتح Claude Code واكتب `/skills`، ثم استخدم `/design-system-architect` أو `/ux-writing-localization` متبوعًا بطلبك. إذا ظهر `File exists` أثناء الربط، تحقّق من النسخة الموجودة قبل إجراء أي تغيير.
+
+**التحديثات** — لتحديث الروابط المحلية في Claude Code، نفّذ `git pull --ff-only` من مجلد المستودع. النسخ المثبّتة عبر رسائل Codex أو ملفات ZIP لا تتحدّث تلقائيًا عند تغيير المستودع.
+
+[دليل Codex](https://developers.openai.com/codex/skills/) · [دليل Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) · [دليل Claude Code](https://code.claude.com/docs/en/skills)
 
 ## استخدام المكتبة وتطويرها
 
