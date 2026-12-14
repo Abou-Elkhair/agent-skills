@@ -1,8 +1,33 @@
 # Agent Skills
 
-مكتبة مهارات لتصميم المنتجات الرقمية وكتابة محتوى واجهاتها. يمكنك استخدام كل مهارة بشكل مستقل، أو الجمع بينها للبحث عن فرص في السوق وتصميم الواجهات وتكييف محتواها مع جمهورك.
+أربع مهارات لتصميم المنتجات الرقمية ومراجعتها. يمكنك استخدام كل مهارة بشكل مستقل، أو الجمع بينها للبحث عن فرص في السوق وتصميم الواجهات وتكييف محتواها مع جمهورك.
 
 [التثبيت في Codex](#codex) · [التثبيت في Claude](#claude) · [التثبيت في Claude Code](#claude-code)
+
+| متى تستخدمها؟ | المهارة |
+| --- | --- |
+| فهم المنافسين وتحديد الفرص | `ux-competitive-analysis` |
+| بناء نظام التصميم وتطبيقه | `design-system-architect` |
+| كتابة الواجهة وترجمتها | `ux-writing-localization` |
+| مراجعة التصميم ومحاكاة استخدام النموذج الأولي | `ui-ux-qc` |
+
+## [UI & UX Design QC](skills/ui-ux-qc/SKILL.md)
+
+أرسل التصميم والمرجع المعتمد وحدّد المهمة الأساسية. تراجع المهارة المكوّنات والمتغيرات والحالات والأيقونات والطباعة والمسافات، وتقارن التصميم بالتنفيذ عند توفره. تشمل المراجعة مبادئ Nielsen العشرة، و٣٠ قانونًا ومفهومًا من Laws of UX، وفحوصًا لإمكانية الوصول وفق WCAG 2.2 ودعم العربية والإنجليزية.
+
+تحصل على ملاحظات مرتبة حسب الخطورة، مع موضع المشكلة والدليل وأثرها والتعديل المقترح واختبار قبول. إذا أرسلت صورة فقط، تميّز المهارة بين ما يظهر في الصورة وما يحتاج لفحص الملف أو تجربة التفاعل.
+
+### مراجعة التصميم
+
+> `$ui-ux-qc` راجع شاشات QC باستخدام CAS وReports كمراجع فقط. افحص الأيقونات وحالات الجدول باللغتين، واكتب ملاحظات جاهزة للصق في Figma من غير تعديل الملف.
+
+### محاكاة اختبار قابلية الاستخدام
+
+> `$ui-ux-qc` جرّب [رابط البروتوتايب] من [شاشة البداية] كمراجع بيانات جديد على المنصة، يستخدم لابتوب وواجهة عربية بصلاحية قراءة فقط. اعثر على أحدث فحص فاشل، حدّد سبب الفشل، ثم ارجع لنفس النتائج. النجاح يعني معرفة السبب والاحتفاظ بالفلتر والترتيب. سجّل أول اختيار وأي تراجع وما توقّعته وما حدث بالفعل.
+
+تبدأ المحاكاة قبل مراجعة المسار المثالي. يوضّح التقرير نتيجة كل مهمة لكل شخصية ويفصل سلوك النموذج المرصود عن ردود الفعل المفترضة. عند تعذّر التفاعل، تحصل على توقّعات وخطة اختبار. تتطلب معرفة سلوك المستخدمين الفعلي إجراء اختبار معهم.
+
+[محاكاة المهام](skills/ui-ux-qc/references/persona.md) · [قوانين تجربة المستخدم](skills/ui-ux-qc/references/behavior.md) · [فحص الواجهة](skills/ui-ux-qc/references/inspection.md) · [التقرير وإعادة الاختبار](skills/ui-ux-qc/references/report.md)
 
 ## [UX Competitive Analysis](skills/ux-competitive-analysis/SKILL.md)
 
@@ -95,12 +120,23 @@ https://github.com/Abou-Elkhair/agent-skills/tree/main/skills/ux-competitive-ana
 Keep existing skills unchanged and verify the installation.
 ```
 
+**UI & UX Design QC**
+
+```text
+$skill-installer
+Install ui-ux-qc from the following GitHub folder for all my projects.
+https://github.com/Abou-Elkhair/agent-skills/tree/main/skills/ui-ux-qc
+Keep existing skills unchanged and verify the installation.
+```
+
 **للتحقق**، افتح محادثة جديدة واكتب `$` ثم اختر اسم المهارة. جرّب أحد الطلبات التالية.
 
 - `$design-system-architect` صمّم شاشة تغيير الموعد باستخدام مكوّنات المشروع.
 - `$ux-writing-localization` عرّب الشاشة المرفقة للسوق السعودي، وضع كل نص في مربع مستقل.
 
 - `$ux-competitive-analysis` قارن تجربة تعديل المواعيد في تطبيقات حجز العيادات في مصر.
+
+- `$ui-ux-qc` جرّب تغيير الموعد كمستخدم جديد ثم راجع الأخطاء وحالات الاسترجاع.
 
 ### Claude
 
@@ -116,6 +152,7 @@ Keep existing skills unchanged and verify the installation.
 | Design System Architect | `skills/design-system-architect` | `design-system-architect.zip` |
 | UX Writing & Localization | `skills/ux-writing-localization` | `ux-writing-localization.zip` |
 | UX Competitive Analysis | `skills/ux-competitive-analysis` | `ux-competitive-analysis.zip` |
+| UI & UX Design QC | `skills/ui-ux-qc` | `ui-ux-qc.zip` |
 
 **للتحقق**، ابحث عن المهارة ضمن **Your plugins** أو **Skills** واطلب استخدامها بالاسم في محادثة جديدة. إذا تعذّر تفعيلها، راجع **Settings → Capabilities** وتأكد من تفعيل **Create and edit files** أو **Code execution and file creation**.
 
@@ -153,7 +190,14 @@ mkdir -p "$HOME/.claude/skills"
 test -f skills/ux-competitive-analysis/SKILL.md && ln -s "$PWD/skills/ux-competitive-analysis" "$HOME/.claude/skills/"
 ```
 
-**٣. تحقّق من التثبيت.** افتح Claude Code واكتب `/skills`، ثم استخدم `/design-system-architect` أو `/ux-writing-localization` أو `/ux-competitive-analysis` متبوعًا بطلبك. إذا ظهر `File exists` أثناء الربط، تحقّق من النسخة الموجودة قبل إجراء أي تغيير.
+**UI & UX Design QC**
+
+```sh
+mkdir -p "$HOME/.claude/skills"
+test -f skills/ui-ux-qc/SKILL.md && ln -s "$PWD/skills/ui-ux-qc" "$HOME/.claude/skills/"
+```
+
+**٣. تحقّق من التثبيت.** افتح Claude Code واكتب `/skills`، ثم استخدم `/design-system-architect` أو `/ux-writing-localization` أو `/ux-competitive-analysis` أو `/ui-ux-qc` متبوعًا بطلبك. إذا ظهر `File exists` أثناء الربط، تحقّق من النسخة الموجودة قبل إجراء أي تغيير.
 
 **التحديثات** — لتحديث الروابط المحلية في Claude Code، نفّذ `git pull --ff-only` من مجلد المستودع. النسخ المثبّتة عبر رسائل Codex أو ملفات ZIP لا تتحدّث تلقائيًا عند تغيير المستودع.
 

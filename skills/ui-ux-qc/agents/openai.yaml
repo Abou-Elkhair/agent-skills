@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI & UX Design QC"
+  short_description: "Audit screens, design tokens, UX laws and accessibility"
+  default_prompt: "Use $ui-ux-qc to audit the provided design and rank evidence-backed fixes with acceptance tests."
