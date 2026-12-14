@@ -1,0 +1,4 @@
+interface:
+  display_name: "UX Strategy"
+  short_description: "Define needs, evidence and measurable product outcomes"
+  default_prompt: "Use $ux-strategy to frame the user problem and propose a research plan."

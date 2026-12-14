@@ -1,0 +1,4 @@
+interface:
+  display_name: "UX Skeleton"
+  short_description: "Build responsive wireframes and interactive task prototypes"
+  default_prompt: "Use $ux-skeleton to build an editable wireframe of the review flow."

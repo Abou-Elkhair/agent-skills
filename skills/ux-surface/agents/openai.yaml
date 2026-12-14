@@ -1,0 +1,4 @@
+interface:
+  display_name: "UX Surface"
+  short_description: "Design high-fidelity screens and document visual decisions"
+  default_prompt: "Use $ux-surface to style the approved screens and verify their states."

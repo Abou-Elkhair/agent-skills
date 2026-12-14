@@ -1,0 +1,4 @@
+interface:
+  display_name: "UX Scope"
+  short_description: "Turn user needs into testable requirements and MVP scope"
+  default_prompt: "Use $ux-scope to define the first release and acceptance criteria."

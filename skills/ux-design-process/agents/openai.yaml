@@ -1,0 +1,4 @@
+interface:
+  display_name: "UX Design Process"
+  short_description: "Coordinate UX stages, approvals and traceable deliverables"
+  default_prompt: "Use $ux-design-process to resume the project from the last approved decision."

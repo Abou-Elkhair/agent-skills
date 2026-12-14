@@ -1,0 +1,25 @@
+{
+  "stage": "strategy",
+  "revision": 1,
+  "status": "draft",
+  "approval": "",
+  "inputs": [],
+  "artifacts": [
+    "strategy.md",
+    "evidence.csv",
+    "research-plan.md"
+  ],
+  "records": [
+    {
+      "id": "N1",
+      "parents": [],
+      "summary": "Hypothesis \u2014 developer needs to identify the returned revision.",
+      "evidence": [
+        "Illustrative brief, rule 1"
+      ]
+    }
+  ],
+  "open": [],
+  "upstream": {},
+  "deferred": {}
+}

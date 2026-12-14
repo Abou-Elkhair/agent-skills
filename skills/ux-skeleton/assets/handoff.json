@@ -1,0 +1,29 @@
+{
+  "stage": "skeleton",
+  "revision": 1,
+  "status": "draft",
+  "approval": "",
+  "inputs": [],
+  "artifacts": [
+    "wireframes.html",
+    "screens.csv",
+    "interaction-notes.md"
+  ],
+  "records": [
+    {
+      "id": "W1",
+      "parents": [
+        "F1"
+      ],
+      "summary": "Details group version and reason with a return to the queue.",
+      "evidence": [
+        "Illustrative brief, rule 1"
+      ]
+    }
+  ],
+  "open": [],
+  "upstream": {
+    "structure": 1
+  },
+  "deferred": {}
+}

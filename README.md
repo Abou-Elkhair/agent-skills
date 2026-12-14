@@ -1,15 +1,98 @@
 # Agent Skills
 
-أربع مهارات لتصميم المنتجات الرقمية ومراجعتها. يمكنك استخدام كل مهارة بشكل مستقل، أو الجمع بينها للبحث عن فرص في السوق وتصميم الواجهات وتكييف محتواها مع جمهورك.
+عشر مهارات لتصميم المنتجات الرقمية ومراجعتها، من فهم المشكلة إلى تسليم الواجهات. يمكنك استخدام كل مهارة بشكل مستقل، أو الجمع بينها للبحث عن فرص في السوق وتصميم الواجهات وتكييف محتواها مع جمهورك.
 
 [التثبيت في Codex](#codex) · [التثبيت في Claude](#claude) · [التثبيت في Claude Code](#claude-code)
 
 | متى تستخدمها؟ | المهارة |
 | --- | --- |
+| تحديد المشكلة واحتياجات المستخدم ومقاييس النجاح | [`ux-strategy`](skills/ux-strategy/SKILL.md) |
+| تحديد نطاق الإصدار وقواعد العمل والصلاحيات | [`ux-scope`](skills/ux-scope/SKILL.md) |
+| تنظيم المعلومات ومسارات المستخدم | [`ux-structure`](skills/ux-structure/SKILL.md) |
+| بناء الوايرفريم والنموذج التفاعلي | [`ux-skeleton`](skills/ux-skeleton/SKILL.md) |
+| تصميم الواجهات النهائية وتسليمها للتطوير | [`ux-surface`](skills/ux-surface/SKILL.md) |
+| إدارة المراحل الخمس واستكمال مشروع قائم | [`ux-design-process`](skills/ux-design-process/SKILL.md) |
 | فهم المنافسين وتحديد الفرص | `ux-competitive-analysis` |
 | بناء نظام التصميم وتطبيقه | `design-system-architect` |
 | كتابة الواجهة وترجمتها | `ux-writing-localization` |
 | مراجعة التصميم ومحاكاة استخدام النموذج الأولي | `ui-ux-qc` |
+
+## مراحل تجربة المستخدم
+
+تستند المراحل الخمس إلى كتاب [The Elements of User Experience لجيسي جيمس غاريت](https://www.peachpit.com/content/images/9780321683687/samplepages/0321683684.pdf). أضفنا **UX Design Process** لتنسيق العمل بينها. يمكنك البدء من أي مرحلة إذا توفّرت مدخلاتها.
+
+لكل مرحلة ملفاتها الخاصة وملف `handoff.json` يحمل معرّفات القرارات والمراجع والإصدار إلى المرحلة التالية. يحفظ المشروع هذه الملفات بجانب أعماله. إذا كانت الأداة تدعم المحادثة فقط، تعرض المهارة المحتوى داخل المحادثة وتوضّح ما لم يُنفّذ.
+
+| المرحلة | ما الذي تستلمه؟ |
+| --- | --- |
+| Strategy | `strategy.md` · `evidence.csv` · `research-plan.md` |
+| Scope | `prd.md` · `backlog.csv` · `permissions.csv` |
+| Structure | `architecture.md` · `sitemap.mmd` · `flows.mmd` · `transitions.csv` |
+| Skeleton | `screens.csv` · `wireframes.html` أو Figma · `interaction-notes.md` |
+| Surface | `ui.html` أو Figma · `mapping.csv` · `handoff.md` |
+| Design Process | `process.md` · `decisions.csv` · فحص تسلسل المراحل |
+
+**مثال متصل** — نتابع طلب مراجعة تقرير من لحظة إعادته للمطوّر حتى ظهور سبب الإعادة في الواجهة.
+
+### [UX Strategy](skills/ux-strategy/SKILL.md)
+
+توازن بين هدف المشروع واحتياج كل فئة. تميّز الملاحظات الموثّقة عن الفرضيات وتقترح دراسة يمكنها تغيير القرار.
+
+**المخرجات** — موجز استراتيجية، سجل أدلة، خطة بحث ومقاييس نجاح.
+
+> `$ux-strategy` حلّل أسباب تكرار إرسال التقارير بعد إعادتها للتعديل. حدّد ما نعرفه وما نحتاج إلى اختباره.
+
+[دليل العمل](skills/ux-strategy/references/guide.md) · [قالب التسليم](skills/ux-strategy/assets/template.md)
+
+### [UX Scope](skills/ux-scope/SKILL.md)
+
+تحوّل الاحتياجات إلى قصص مستخدمين ومتطلبات وظيفية ومحتوى. تحدّد أولويات الإصدار وتوثّق ما سيؤجّل وأسباب التأجيل.
+
+**المخرجات** — وثيقة متطلبات المنتج، قائمة أعمال مرتّبة، مصفوفة صلاحيات ومعايير قبول.
+
+> `$ux-scope` حدّد من يمكنه إعادة التقرير، ومتى يكون السبب إلزاميًا. اكتب اختبارات القبول وسجّل القرارات الناقصة.
+
+[دليل العمل](skills/ux-scope/references/guide.md) · [قالب التسليم](skills/ux-scope/assets/template.md)
+
+### [UX Structure](skills/ux-structure/SKILL.md)
+
+تفصل بين خريطة أقسام المنتج وما يفعله المستخدم وكيف تتغيّر حالة الطلب عند انتقاله بين الأدوار.
+
+**المخرجات** — هيكل معلومات، خرائط تنقّل وتدفّقات قابلة للتعديل، جدول انتقال الحالات.
+
+> `$ux-structure` ارسم رحلة إعادة التقرير من المراجع إلى المطوّر. وضّح ما يحدث إذا تغيّرت النسخة أثناء المراجعة.
+
+[دليل العمل](skills/ux-structure/references/guide.md) · [قالب التسليم](skills/ux-structure/assets/template.md)
+
+### [UX Skeleton](skills/ux-skeleton/SKILL.md)
+
+تحدّد ترتيب المحتوى وأماكن الإجراءات والتنقّل قبل اعتماد الشكل البصري. تربط الشاشات وتختبر الرجوع والأخطاء والحفاظ على بيانات المستخدم.
+
+**المخرجات** — سجل الشاشات، وايرفريم تفاعلي قابل للتعديل في Figma أو HTML، وملاحظات تفاعل.
+
+> `$ux-skeleton` ابنِ نموذجًا يفتح تفاصيل التقرير المعاد ثم يرجع للقائمة بنفس الفلاتر والترتيب.
+
+[دليل العمل](skills/ux-skeleton/references/guide.md) · [قالب التسليم](skills/ux-skeleton/assets/template.md)
+
+### [UX Surface](skills/ux-surface/SKILL.md)
+
+تطبّق الهوية ونظام التصميم على الشاشات المعتمدة. تراجع التباين والنصوص الطويلة والحركة واتجاه الواجهة من دون إعادة فتح قرارات التدفق المعتمدة.
+
+**المخرجات** — واجهات عالية الدقة، ربط المكوّنات بقيم التصميم، مواصفات الحركة والتسليم ونتائج المراجعة.
+
+> `$ux-surface` طبّق مكتبة المشروع على شاشة التفاصيل بالعربية والإنجليزية مع حالات التحميل والخطأ.
+
+[دليل العمل](skills/ux-surface/references/guide.md) · [قالب التسليم](skills/ux-surface/assets/template.md)
+
+### [UX Design Process](skills/ux-design-process/SKILL.md)
+
+تحدّد نقطة البداية من الملفات والقرارات المتاحة، وتربط كل مرحلة بالتي تليها. عند تغيّر متطلب، تحدّد الشاشات والاختبارات المتأثرة وتحتفظ بالنسخ المعتمدة.
+
+**المخرجات** — فهرس للمخرجات، سجل للقرارات، تتبّع المتطلبات من الاحتياج إلى الواجهة، وتقرير بالفجوات المتبقية.
+
+> `$ux-design-process` لدينا نطاق معتمد. ابدأ من هيكل المعلومات وتوقّف بعد النموذج التفاعلي. اترك الشاشات الحالية كما هي.
+
+[دليل العمل](skills/ux-design-process/references/routing.md) · [قالب التسليم](skills/ux-design-process/assets/process.md)
 
 ## [UI & UX Design QC](skills/ui-ux-qc/SKILL.md)
 
@@ -93,6 +176,23 @@
 
 انسخ رسالة المهارة المطلوبة إلى محادثة في Codex. لتثبيت عدة مهارات، أرسل كل رسالة على حدة.
 
+**تثبيت المراحل الخمس ومنسّقها معًا**
+
+```text
+$skill-installer
+Install the following six skills for all projects from Abou-Elkhair/agent-skills on main:
+skills/ux-strategy
+skills/ux-scope
+skills/ux-structure
+skills/ux-skeleton
+skills/ux-surface
+skills/ux-design-process
+Skip installed skills, preserve other skills and verify each installation.
+```
+
+<details>
+<summary>تثبيت مهارة واحدة في Codex</summary>
+
 **Design System Architect**
 
 ```text
@@ -129,6 +229,62 @@ https://github.com/Abou-Elkhair/agent-skills/tree/main/skills/ui-ux-qc
 Keep existing skills unchanged and verify the installation.
 ```
 
+**UX Strategy**
+
+```text
+$skill-installer
+Install ux-strategy from the following GitHub folder for all my projects.
+https://github.com/Abou-Elkhair/agent-skills/tree/main/skills/ux-strategy
+Keep existing skills unchanged and verify the installation.
+```
+
+**UX Scope**
+
+```text
+$skill-installer
+Install ux-scope from the following GitHub folder for all my projects.
+https://github.com/Abou-Elkhair/agent-skills/tree/main/skills/ux-scope
+Keep existing skills unchanged and verify the installation.
+```
+
+**UX Structure**
+
+```text
+$skill-installer
+Install ux-structure from the following GitHub folder for all my projects.
+https://github.com/Abou-Elkhair/agent-skills/tree/main/skills/ux-structure
+Keep existing skills unchanged and verify the installation.
+```
+
+**UX Skeleton**
+
+```text
+$skill-installer
+Install ux-skeleton from the following GitHub folder for all my projects.
+https://github.com/Abou-Elkhair/agent-skills/tree/main/skills/ux-skeleton
+Keep existing skills unchanged and verify the installation.
+```
+
+**UX Surface**
+
+```text
+$skill-installer
+Install ux-surface from the following GitHub folder for all my projects.
+https://github.com/Abou-Elkhair/agent-skills/tree/main/skills/ux-surface
+Keep existing skills unchanged and verify the installation.
+```
+
+**UX Design Process**
+
+```text
+$skill-installer
+Install ux-design-process from the following GitHub folder for all my projects.
+https://github.com/Abou-Elkhair/agent-skills/tree/main/skills/ux-design-process
+Keep existing skills unchanged and verify the installation.
+```
+
+</details>
+
 **للتحقق**، افتح محادثة جديدة واكتب `$` ثم اختر اسم المهارة. جرّب أحد الطلبات التالية.
 
 - `$design-system-architect` صمّم شاشة تغيير الموعد باستخدام مكوّنات المشروع.
@@ -153,6 +309,12 @@ Keep existing skills unchanged and verify the installation.
 | UX Writing & Localization | `skills/ux-writing-localization` | `ux-writing-localization.zip` |
 | UX Competitive Analysis | `skills/ux-competitive-analysis` | `ux-competitive-analysis.zip` |
 | UI & UX Design QC | `skills/ui-ux-qc` | `ui-ux-qc.zip` |
+| UX Strategy | `skills/ux-strategy` | `ux-strategy.zip` |
+| UX Scope | `skills/ux-scope` | `ux-scope.zip` |
+| UX Structure | `skills/ux-structure` | `ux-structure.zip` |
+| UX Skeleton | `skills/ux-skeleton` | `ux-skeleton.zip` |
+| UX Surface | `skills/ux-surface` | `ux-surface.zip` |
+| UX Design Process | `skills/ux-design-process` | `ux-design-process.zip` |
 
 **للتحقق**، ابحث عن المهارة ضمن **Your plugins** أو **Skills** واطلب استخدامها بالاسم في محادثة جديدة. إذا تعذّر تفعيلها، راجع **Settings → Capabilities** وتأكد من تفعيل **Create and edit files** أو **Code execution and file creation**.
 
@@ -168,6 +330,9 @@ cd agent-skills
 ```
 
 **٢. من المجلد الرئيسي للمستودع، نفّذ أوامر المهارة المطلوبة.** تنشئ هذه الأوامر رابطًا محليًا يتيح استخدام المهارة في جميع مشاريعك على الجهاز. احتفظ بالمستودع في مكانه حتى يظل الرابط صالحًا.
+
+<details>
+<summary>أوامر الربط المحلي لكل مهارة</summary>
 
 **Design System Architect**
 
@@ -197,13 +362,70 @@ mkdir -p "$HOME/.claude/skills"
 test -f skills/ui-ux-qc/SKILL.md && ln -s "$PWD/skills/ui-ux-qc" "$HOME/.claude/skills/"
 ```
 
-**٣. تحقّق من التثبيت.** افتح Claude Code واكتب `/skills`، ثم استخدم `/design-system-architect` أو `/ux-writing-localization` أو `/ux-competitive-analysis` أو `/ui-ux-qc` متبوعًا بطلبك. إذا ظهر `File exists` أثناء الربط، تحقّق من النسخة الموجودة قبل إجراء أي تغيير.
+**UX Strategy**
+
+```sh
+mkdir -p "$HOME/.claude/skills"
+test -f skills/ux-strategy/SKILL.md && ln -s "$PWD/skills/ux-strategy" "$HOME/.claude/skills/"
+```
+
+**UX Scope**
+
+```sh
+mkdir -p "$HOME/.claude/skills"
+test -f skills/ux-scope/SKILL.md && ln -s "$PWD/skills/ux-scope" "$HOME/.claude/skills/"
+```
+
+**UX Structure**
+
+```sh
+mkdir -p "$HOME/.claude/skills"
+test -f skills/ux-structure/SKILL.md && ln -s "$PWD/skills/ux-structure" "$HOME/.claude/skills/"
+```
+
+**UX Skeleton**
+
+```sh
+mkdir -p "$HOME/.claude/skills"
+test -f skills/ux-skeleton/SKILL.md && ln -s "$PWD/skills/ux-skeleton" "$HOME/.claude/skills/"
+```
+
+**UX Surface**
+
+```sh
+mkdir -p "$HOME/.claude/skills"
+test -f skills/ux-surface/SKILL.md && ln -s "$PWD/skills/ux-surface" "$HOME/.claude/skills/"
+```
+
+**UX Design Process**
+
+```sh
+mkdir -p "$HOME/.claude/skills"
+test -f skills/ux-design-process/SKILL.md && ln -s "$PWD/skills/ux-design-process" "$HOME/.claude/skills/"
+```
+
+</details>
+
+**٣. تحقّق من التثبيت.** افتح Claude Code واكتب `/skills`، ثم اختر اسم المهارة مسبوقًا بعلامة `/`، مثل `/ux-design-process`، واكتب طلبك. إذا ظهر `File exists` أثناء الربط، تحقّق من النسخة الموجودة قبل إجراء أي تغيير.
 
 **التحديثات** — لتحديث الروابط المحلية في Claude Code، نفّذ `git pull --ff-only` من مجلد المستودع. النسخ المثبّتة عبر رسائل Codex أو ملفات ZIP لا تتحدّث تلقائيًا عند تغيير المستودع.
 
 [دليل Codex](https://developers.openai.com/codex/skills/) · [دليل Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) · [دليل Claude Code](https://code.claude.com/docs/en/skills)
 
+### أدوات أخرى
+
+إذا كانت أداتك تدعم [معيار Agent Skills](https://agentskills.io/specification)، استورد مجلد المهارة بكامل محتوياته حسب تعليمات الأداة. تختلف إمكانات حفظ الملفات وتشغيل Python وتعديل Figma من تطبيق لآخر.
+
 ## استخدام المكتبة وتطويرها
+
+للتحقق من ترابط المراحل، راجع [صيغة التسليم](skills/ux-design-process/references/contract.md) و[سيناريوهات الاختبار](tests/ux-planes.md). شغّل الأمر التالي من جذر المستودع بعد استبدال المسار بمجلد المشروع.
+
+```sh
+python3 skills/ux-design-process/scripts/check_handoffs.py /path/to/project/ux/*/handoff.json
+```
+
+يتحقق الفحص من وجود الملفات وترابط المعرّفات والإصدارات. أضف `--release` لفحص المراحل الخمس واعتماداتها المسجّلة قبل التسليم. تظل مراجعة المحتوى والتجربة الفعلية خطوة مستقلة.
+
 
 احتفظ بملفات كل مهارة ومراجعها وأدواتها داخل المجلد نفسه. يتطلب تعديل ملفات Figma مباشرةً صلاحية الكتابة على الملف المستهدف.
 

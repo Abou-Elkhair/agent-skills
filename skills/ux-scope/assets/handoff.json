@@ -1,0 +1,29 @@
+{
+  "stage": "scope",
+  "revision": 1,
+  "status": "draft",
+  "approval": "",
+  "inputs": [],
+  "artifacts": [
+    "prd.md",
+    "backlog.csv",
+    "permissions.csv"
+  ],
+  "records": [
+    {
+      "id": "R1",
+      "parents": [
+        "N1"
+      ],
+      "summary": "Author sees return reason and revision together.",
+      "evidence": [
+        "Illustrative brief, rule 1"
+      ]
+    }
+  ],
+  "open": [],
+  "upstream": {
+    "strategy": 1
+  },
+  "deferred": {}
+}

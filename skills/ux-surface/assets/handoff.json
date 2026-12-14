@@ -1,0 +1,29 @@
+{
+  "stage": "surface",
+  "revision": 1,
+  "status": "draft",
+  "approval": "",
+  "inputs": [],
+  "artifacts": [
+    "ui.html",
+    "mapping.csv",
+    "handoff.md"
+  ],
+  "records": [
+    {
+      "id": "V1",
+      "parents": [
+        "W1"
+      ],
+      "summary": "Return reason is legible in both locales with visible focus.",
+      "evidence": [
+        "Illustrative brief, rule 1"
+      ]
+    }
+  ],
+  "open": [],
+  "upstream": {
+    "skeleton": 1
+  },
+  "deferred": {}
+}

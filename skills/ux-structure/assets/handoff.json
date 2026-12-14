@@ -1,0 +1,30 @@
+{
+  "stage": "structure",
+  "revision": 1,
+  "status": "draft",
+  "approval": "",
+  "inputs": [],
+  "artifacts": [
+    "architecture.md",
+    "sitemap.mmd",
+    "flows.mmd",
+    "transitions.csv"
+  ],
+  "records": [
+    {
+      "id": "F1",
+      "parents": [
+        "R1"
+      ],
+      "summary": "Author opens returned v3 and returns to the same filtered queue.",
+      "evidence": [
+        "Illustrative brief, rule 1"
+      ]
+    }
+  ],
+  "open": [],
+  "upstream": {
+    "scope": 1
+  },
+  "deferred": {}
+}

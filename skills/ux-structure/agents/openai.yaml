@@ -1,0 +1,4 @@
+interface:
+  display_name: "UX Structure"
+  short_description: "Map information architecture and cross-role task flows"
+  default_prompt: "Use $ux-structure to map role transitions and failure recovery."
