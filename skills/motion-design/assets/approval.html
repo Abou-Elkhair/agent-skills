@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motion preview</title>
+<style>
+body{margin:0;background:#edf3f7;color:#153349;font:16px system-ui;display:grid;min-height:100vh;place-items:center}
+main{text-align:center;padding:2rem}figure{margin:0 auto 2rem;padding:3rem;background:white;border-radius:24px}
+svg{width:min(38vw,160px);height:auto;display:block;overflow:visible}
+[data-motion]{transform-box:fill-box;transform-origin:center}
+button{background:#153349;color:white;font:inherit;padding:.7rem 1.4rem;border:0;border-radius:12px;cursor:pointer}
+label{display:block;margin-top:1.25rem}button:focus-visible{outline:3px solid #08785f;outline-offset:4px}
+</style><main><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#194566" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <title>Approved report</title>
+  <g id="document">
+    <path d="M10 21H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8l5 5v2" />
+    <path d="M13 3v4a2 2 0 0 0 2 2h4M8 12h4M8 16h2" />
+  </g>
+  <circle id="badge" data-motion="pop" cx="17.5" cy="17.5" r="5.5" fill="#08785F" stroke="none" />
+  <path id="check" d="m14.8 17.6 1.8 1.8 3.5-3.8" stroke="#FFFFFF" stroke-width="1.7" pathLength="1" stroke-dasharray="1" data-motion="draw" />
+</svg></figure><button type="button">Replay</button>
+<label><input type="checkbox"> Static preview</label>
+<p role="status"></p></main><script>
+const tracks=[["pop", [{"transform": "scale(0.65)", "opacity": 0}, {"transform": "scale(1)", "opacity": 1}], 220, 0], ["draw", [{"strokeDashoffset": "1"}, {"strokeDashoffset": "0"}], 250, 115]];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+const still=document.querySelector('input');
+const statusLine=document.querySelector('[role=status]');
+let running=[];
+function play(){
+  running.forEach(a=>a.cancel());
+  running=[];
+  const staticOnly=reduce.matches || still.checked || !Element.prototype.animate;
+  statusLine.textContent=staticOnly?'Showing the final state.':'';
+  if(staticOnly)return;
+  for(const [name,frames,duration,delay] of tracks){
+    const part=document.querySelector('[data-motion="'+name+'"]');
+    running.push(part.animate(frames,{duration,delay,easing:'cubic-bezier(.2,.75,.25,1)',fill:'backwards'}));
+  }
+}
+document.querySelector('button').onclick=play;
+still.onchange=play;
+reduce.addEventListener('change',play);
+play();
+</script></html>

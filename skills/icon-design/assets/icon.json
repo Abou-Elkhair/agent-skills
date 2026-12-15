@@ -1,0 +1,16 @@
+{
+  "name": "report-approved",
+  "source": "report-approved.svg",
+  "medium": "layered SVG",
+  "viewBox": [0, 0, 24, 24],
+  "target": [24, 24],
+  "rtlMirror": false,
+  "layers": [
+    {"id": "document", "role": "fixed silhouette"},
+    {"id": "badge", "pivot": [17.5, 17.5], "role": "status background"},
+    {"id": "check", "role": "confirmation stroke"}
+  ],
+  "trigger": "approval confirmed",
+  "rest": "complete static icon",
+  "reducedMotion": "show complete icon immediately"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Icon Design"
+  short_description: "Create cohesive 2D and 3D icons from a style and brief"
+  default_prompt: "Use $icon-design to create an editable 24px icon for an approved report."

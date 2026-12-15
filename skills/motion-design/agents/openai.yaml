@@ -1,0 +1,4 @@
+interface:
+  display_name: "Motion Design"
+  short_description: "Animate icons, UI transitions and original motion graphics"
+  default_prompt: "Use $motion-design to animate this icon on success and provide a reduced-motion state."

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#194566" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <title>Approved report</title>
+  <g id="document">
+    <path d="M10 21H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8l5 5v2"/>
+    <path d="M13 3v4a2 2 0 0 0 2 2h4M8 12h4M8 16h2"/>
+  </g>
+  <circle id="badge" cx="17.5" cy="17.5" r="5.5" fill="#08785F" stroke="none"/>
+  <path id="check" d="m14.8 17.6 1.8 1.8 3.5-3.8" stroke="#FFFFFF" stroke-width="1.7"/>
+</svg>

@@ -1,6 +1,6 @@
 # Agent Skills
 
-عشر مهارات لتصميم المنتجات الرقمية ومراجعتها، من فهم المشكلة إلى تسليم الواجهات. يمكنك استخدام كل مهارة بشكل مستقل، أو الجمع بينها للبحث عن فرص في السوق وتصميم الواجهات وتكييف محتواها مع جمهورك.
+اثنتا عشرة مهارة لتصميم المنتجات الرقمية ومراجعتها، من فهم المشكلة إلى تسليم الواجهات. يمكنك استخدام كل مهارة بشكل مستقل، أو الجمع بينها للبحث عن فرص في السوق وتصميم الواجهات وتكييف محتواها مع جمهورك.
 
 [التثبيت في Codex](#codex) · [التثبيت في Claude](#claude) · [التثبيت في Claude Code](#claude-code)
 
@@ -16,6 +16,8 @@
 | بناء نظام التصميم وتطبيقه | `design-system-architect` |
 | كتابة الواجهة وترجمتها | `ux-writing-localization` |
 | مراجعة التصميم ومحاكاة استخدام النموذج الأولي | `ui-ux-qc` |
+| تصميم أيقونة أو مجموعة متناسقة من وصف وأسلوب بصري | `icon-design` |
+| تحريك الأيقونات والعناصر وانتقالات الواجهة | `motion-design` |
 
 ## مراحل تجربة المستخدم
 
@@ -168,13 +170,38 @@
 
 [ترجمة الشاشات](skills/ux-writing-localization/references/screens.md) · [قالب قاموس المصطلحات](skills/ux-writing-localization/assets/glossary.csv) · [فحص ملفات الترجمة](skills/ux-writing-localization/references/catalogs.md) · [سيناريوهات الاختبار](tests/copy-scenarios.md)
 
+## [Icon Design](skills/icon-design/SKILL.md)
+
+حدّد الأسلوب البصري ووصف الأيقونة. أضف المقاس ومكان الاستخدام إن كانا معروفين. تضبط المهارة شكل الأيقونة ووزن الخط والفراغات لتظل واضحة بالحجم الفعلي. عند تصميم مجموعة، توحّد الزوايا والنسب، وفي الأسلوب ثلاثي الأبعاد تثبّت زاوية الكاميرا والخامات والإضاءة.
+
+- **للواجهات** — «صمّم ٣ أيقونات خطية بمقاس 20×20 لحالات التقرير المعتمد والمرفوض وقيد المراجعة. عايز كل واحدة SVG بطبقات قابلة للتحريك».
+- **للرسوم ثلاثية الأبعاد** — «صمّم محفظة مفتوحة بأسلوب 3D Clay بلون أخضر داكن وعملة ذهبية، بخلفية شفافة لشاشة الترحيب». حدّد إن كنت تحتاج صورة PNG أو نموذجًا قابلًا للدوران مثل GLB. يعتمد التصدير على الأدوات المتاحة.
+
+![تقرير معتمد](skills/icon-design/assets/report-approved.svg) [ملف الأيقونة](skills/icon-design/assets/report-approved.svg) · [وصف الطبقات](skills/icon-design/assets/icon.json) · [دليل الإنتاج](skills/icon-design/references/production.md)
+
+## [Motion Design](skills/motion-design/SKILL.md)
+
+أرسل أيقونة أو صف الحركة المطلوبة في تصميمك، وحدّد متى تبدأ وماذا يرى المستخدم في النهاية. تضع المهارة تسلسل الحركة وتوقيتها، وتجهّز نسخة تراعي تفضيل تقليل الحركة. يمكنك استخدامها وحدها لانتقالات الواجهة والرسوم المتحركة، أو مع أيقونات المهارة السابقة.
+
+> بعد تأكيد اعتماد التقرير، خلّي الورقة ثابتة واظهر الشارة الخضراء ثم ارسم علامة الصح مرة واحدة. لو المستخدم مفعّل تقليل الحركة، أظهر النتيجة فورًا.
+
+نزّل [approval.html](skills/motion-design/assets/approval.html) وافتحه في المتصفح لتجربة إعادة التشغيل والعرض الثابت. راجع [قالب التوقيت](skills/motion-design/assets/timeline.md) و[دليل الحركة](skills/motion-design/references/motion.md) لتطبيق الفكرة على تصميم آخر.
+
 ## تثبيت المهارات
 
 يمكنك تثبيت مهارة واحدة أو أكثر. إذا كان المستودع خاصًا، استخدم حساب GitHub لديه صلاحية القراءة. لا تضع كلمة المرور أو رمز الوصول في المحادثة.
 
 ### Codex
 
-انسخ رسالة المهارة المطلوبة إلى محادثة في Codex. لتثبيت عدة مهارات، أرسل كل رسالة على حدة.
+انسخ رسالة المهارة المطلوبة إلى محادثة في Codex. يمكنك أيضًا نسخ رسالة التثبيت المجمّع أدناه.
+
+**تثبيت تصميم الأيقونات والحركة معًا**
+
+```text
+$skill-installer
+Install skills/icon-design and skills/motion-design from Abou-Elkhair/agent-skills on main for all projects.
+Preserve existing skills and verify both installations.
+```
 
 **تثبيت المراحل الخمس ومنسّقها معًا**
 
@@ -192,6 +219,22 @@ Skip installed skills, preserve other skills and verify each installation.
 
 <details>
 <summary>تثبيت مهارة واحدة في Codex</summary>
+
+**Icon Design**
+
+```text
+$skill-installer
+Install https://github.com/Abou-Elkhair/agent-skills/tree/main/skills/icon-design for all projects.
+Preserve existing skills and verify installation.
+```
+
+**Motion Design**
+
+```text
+$skill-installer
+Install https://github.com/Abou-Elkhair/agent-skills/tree/main/skills/motion-design for all projects.
+Preserve existing skills and verify installation.
+```
 
 **Design System Architect**
 
@@ -315,6 +358,8 @@ Keep existing skills unchanged and verify the installation.
 | UX Skeleton | `skills/ux-skeleton` | `ux-skeleton.zip` |
 | UX Surface | `skills/ux-surface` | `ux-surface.zip` |
 | UX Design Process | `skills/ux-design-process` | `ux-design-process.zip` |
+| Icon Design | `skills/icon-design` | `icon-design.zip` |
+| Motion Design | `skills/motion-design` | `motion-design.zip` |
 
 **للتحقق**، ابحث عن المهارة ضمن **Your plugins** أو **Skills** واطلب استخدامها بالاسم في محادثة جديدة. إذا تعذّر تفعيلها، راجع **Settings → Capabilities** وتأكد من تفعيل **Create and edit files** أو **Code execution and file creation**.
 
@@ -333,6 +378,20 @@ cd agent-skills
 
 <details>
 <summary>أوامر الربط المحلي لكل مهارة</summary>
+
+**Icon Design**
+
+```sh
+mkdir -p "$HOME/.claude/skills"
+test -f skills/icon-design/SKILL.md && ln -s "$PWD/skills/icon-design" "$HOME/.claude/skills/"
+```
+
+**Motion Design**
+
+```sh
+mkdir -p "$HOME/.claude/skills"
+test -f skills/motion-design/SKILL.md && ln -s "$PWD/skills/motion-design" "$HOME/.claude/skills/"
+```
 
 **Design System Architect**
 
